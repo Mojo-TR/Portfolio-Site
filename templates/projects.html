@@ -1,0 +1,130 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Portfolio{% endblock %}
+
+{% block content %}
+
+<div class="card-body bg-light text-center py-4">
+    <h1 class="display-5 fw-bold text-body-emphasis mb-3">Projects</h1>
+    <p class="lead fw-semibold mx-auto" style="max-width: 600px;">
+        Turning complex data into clear, actionable software.
+    </p>
+    <p class="mx-auto" style="max-width: 600px;">
+        A collection of data-driven and full-stack projects where I combine engineering precision with analytical
+        insight.
+    </p>
+    <a href="https://github.com/Mojo-TR/" target="_blank" class="btn btn-dark fw-bold border-white mt-3">My Repositories</a>
+</div>
+
+<div class="p-4 mt-4 mx-4 text-center ">
+    <h3> Project Spotlight</h3>
+    <h6> 311 Forecasting</h6>
+    <p> A data-driven forecasting project designed to predict future 311 service requests and uncover complaint trends
+        across Houston neighborhoods. With the goal to help city departments make proactive, data-informed decisions.
+        With clean and structured data, a Prophet-based time-series model was developed and tuned to capture seasonal
+        and geographic patterns. These forecasts were integrated into an interactive Dash dashboard, allowing users to
+        filter insights by department, category, or location. The result is a scalable, visual system that transforms
+        complex service data into clear, actionable insights—enabling teams to anticipate demand, optimize resource
+        allocation, and improve community response efficiency.</p>
+        <nav class="nav justify-content-center">
+        <a class="nav-link" href="https://github.com/Mojo-TR/311Forecasting">Reopsitory</a>
+    </nav>
+    <div id="carouselExampleAutoplaying" class="carousel slide px-4 mb-4" data-bs-ride="carousel">
+        <div class="carousel-inner">
+            <div class="carousel-item active">
+                <img src="{{ url_for('static', filename='images/home.png') }}" class="d-block w-100 border-secondary" alt="home">
+            </div>
+            <div class="carousel-item">
+                <img src="{{ url_for('static', filename='images/map.png') }}" class="d-block w-100 border-secondary" alt="map">
+            </div>
+            <div class="carousel-item">
+                <img src="{{ url_for('static', filename='images/metrics.png') }}" class="d-block w-100 border-secondary" alt="metrics">
+            </div>
+            <div class="carousel-item">
+                <img src="{{ url_for('static', filename='images/timeseries.png') }}" class="d-block w-100 border-secondary" alt="timeseries">
+            </div>
+            <div class="carousel-item">
+                <img src="{{ url_for('static', filename='images/forecast.png') }}" class="d-block w-100 border-secondary" alt="forecasts">
+            </div>
+            <div class="carousel-item">
+                <img src="{{ url_for('static', filename='images/summary.png') }}" class="d-block w-100 border-secondary" alt="summary">
+            </div>
+        </div>
+        <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="prev">
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Previous</span>
+        </button>
+        <button class="carousel-control-next" type="button" data-bs-target="#carouselExampleAutoplaying"
+                data-bs-slide="next">
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Next</span>
+        </button>
+    </div>
+</div>
+
+<div class="container pb-5">
+    <h3 class="text-center mb-1">My Projects</h3>
+    <div class="row justify-content-center align-items-stretch gx-4">
+        <div class="col-md-4 d-flex">
+            <div class="card bg-light m-3 d-flex flex-column h-100 w-100">
+                <div class="card-header">311 Forecasting</div>
+                <div class="card-body d-flex flex-column">
+                    <p class="card-text">Predict Houston 311 complaints with interactive dashboards.</p>
+                    <div class="mb-2">
+                        <span class="badge rounded-pill bg-dark">Python</span>
+                        <span class="badge rounded-pill bg-dark">Plotly</span>
+                        <span class="badge rounded-pill bg-dark">Dash</span>
+                        <span class="badge rounded-pill bg-dark">Prophet</span>
+                        <span class="badge rounded-pill bg-dark">Pandas</span>
+                    </div>
+                    <a href="https://github.com/Mojo-TR/311Forecasting" target="_blank" class="nav-item mt-auto">View Repo</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 d-flex">
+            <div class="card bg-light m-3 d-flex flex-column h-100 w-100">
+                <div class="card-header">NFL Team Analytics</div>
+                <div class="card-body d-flex flex-column">
+                    <p class="card-text">Rank NFL teams using data-driven performance metrics.</p>
+                    <div class="mb-2">
+                        <span class="badge rounded-pill bg-dark">Python</span>
+                        <span class="badge rounded-pill bg-dark">Plotly</span>
+                        <span class="badge rounded-pill bg-dark">Pandas</span>
+                        <span class="badge rounded-pill bg-dark">Polars</span>
+                    </div>
+                    <a href="https://github.com/Mojo-TR/NFL-Analytics" target="_blank" class="nav-item mt-auto">View Repo</a>
+                </div>
+            </div>
+        </div>
+
+        <div class="col-md-4 d-flex">
+            <div class="card bg-light m-3 d-flex flex-column h-100 w-100">
+                <div class="card-header">Flood Risk Price Analysis</div>
+                <div class="card-body d-flex flex-column">
+                    <p class="card-text">Analyzes the affect flood zones have on property value across Harris County.</p>
+                    <div class="mb-2">
+                        <span class="badge rounded-pill bg-dark">Python</span>
+                        <span class="badge rounded-pill bg-dark">Pandas</span>
+                        <span class="badge rounded-pill bg-dark">PostgreSQL</span>
+                        <span class="badge rounded-pill bg-dark">Plotly</span>
+                        <span class="badge rounded-pill bg-dark">GeoPandas</span>
+                    </div>
+                    <a href="https://github.com/Mojo-TR/Flood_Risk_Analysis" target="_blank" class="nav-item mt-auto">View Repo</a>
+                </div>
+            </div>
+        </div>
+
+    </div>
+</div>
+
+<div class="mt-4 text-primary text-center">
+    <p class="fs-4 mb-1">Want to learn more or collaborate? Let’s connect.</p>
+    <nav class="nav justify-content-center">
+        <a class="nav-link" href="https://www.linkedin.com/in/mojotr/" target="_blank">LinkedIn</a>
+        <a class="nav-link" href="mailto:mojoroberts9702@gmail.com">Email</a>
+    </nav>
+</div>
+
+{% endblock %}

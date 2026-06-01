@@ -1,0 +1,59 @@
+{% extends "base.html" %}
+
+{% block title %}Home - Portfolio{% endblock %}
+
+{% block content %}
+
+<div class="col p-4 card-body bg-light text-center">
+    <div class="card-body text-center ">
+        <h1 class="card-title mb-3">About Me</h1>
+        <p class="lead px-5">Hi, I’m Mojo, a results-driven software developer and data enthusiast who thrives at the
+            intersection of engineering and analytics. I build intelligent, data-powered solutions that turn raw
+            information
+            into real impact. From designing full-stack web applications in Flask and React to developing predictive
+            models
+            that uncover patterns and optimize performance, I focus on clean architecture, scalability, and
+            measurable
+            outcomes. My work blends sharp technical execution with creative problem-solving, the kind that makes
+            products
+            faster, smarter, and more intuitive. I’m currently pursuing full-time opportunities where I can
+            contribute
+            to
+            data-driven development, automation, and end-to-end software solutions that move the needle for users
+            and
+            businesses alike.</p>
+        <a href="{{ url_for('projects') }}" class="btn btn-dark fw-bold border-white mt-3">Learn More</a>
+    </div>
+</div>
+
+<div class="d-flex flex-wrap justify-content-center gap-4 text-center my-4 p-4 ">
+    <div class="card p-3 shadow-sm" style="max-width: 400px;">
+        <h2 class="card-title mb-3">Professional Values & Approach</h2>
+        <p class="lead">I value clean architecture, reproducibility, and collaboration.
+            My best work happens at the intersection of logic, design, and measurable outcomes.</p>
+    </div>
+    <div class="card p-3 shadow-sm" style="max-width: 400px;">
+        <h2 class="card-title mb-3">Career Goals</h2>
+        <p class="lead">I’m currently seeking a full-time role where I can contribute to data-driven
+            development and deliver software that scales.</p>
+    </div>
+    <div class="card p-3 shadow-sm" style="max-width: 400px;">
+        <h2 class="card-title mb-3">Technical Strengths</h2>
+        <ul class="list-group list-group-flush">
+            <li class="list-group-item">Full-stack web development</li>
+            <li class="list-group-item">Data cleaning & analysis</li>
+            <li class="list-group-item">Machine learning & forecasting</li>
+            <li class="list-group-item">API design & integration</li>
+            <li class="list-group-item">Visualization & storytelling</li>
+        </ul>
+    </div>
+</div>
+
+<div class="mt-4 text-primary text-center">
+    <p class="fs-4 mb-1">Take a look at my resume</p>
+    <nav class="nav justify-content-center">
+        <a href="https://docs.google.com/document/d/1rjKgHWiubDblMH6WMlpIQr6xNiwZWpnC/edit?usp=sharing&ouid=118022932957077150672&rtpof=true&sd=true" target="_blank">Resume</a>
+    </nav>
+</div>
+
+{% endblock %}

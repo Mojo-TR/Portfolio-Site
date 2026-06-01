@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>{% block title %}Portfolio{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/bootstrap.css') }}">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    document.addEventListener('DOMContentLoaded', function () {
+      const tooltipTriggerList = [].slice.call(document.querySelectorAll('[data-bs-toggle="tooltip"]'))
+      tooltipTriggerList.forEach(function (tooltipTriggerEl) {
+        new bootstrap.Tooltip(tooltipTriggerEl)
+      })
+    })
+    </script>
+    <style>
+        html, body {
+            height: 100%;
+        }
+
+        body {
+            display: flex;
+            flex-direction: column;
+        }
+
+        main {
+            flex-grow: 1;
+        }
+    </style>
+</head>
+<body>
+
+<header>
+    <nav class="navbar navbar-expand-lg bg-primary" data-bs-theme="dark">
+        <div class="container-fluid">
+            <a class="navbar-brand" href="#">MOJOOLU ROBERTS</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarColor01"
+                    aria-controls="navbarColor01" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarColor01">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="{{ url_for('home') }}">Home
+                            <span class="visually-hidden">(current)</span>
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('projects') }}">Projects</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="{{ url_for('about') }}">About</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="mailto:mojoroberts9702@gmail.com">Contact</a>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+</header>
+
+<main class="flex-grow-1">
+    {% block content %}{% endblock %}
+</main>
+
+<footer>
+    <div class="container">
+        <footer class="d-flex flex-wrap justify-content-between align-items-center py-3 my-4 border-top">
+            <div class="col-md-4 d-flex align-items-center"><a href="/"
+                                                               class="mb-3 me-2 mb-md-0 text-body-secondary text-decoration-none lh-1"
+                                                               aria-label="Bootstrap">
+            </a> <span class="mb-3 mb-md-0 text-body-secondary">© 2025 Mojoolu Roberts</span></div>
+            <ul class="nav col-md-4 justify-content-end list-unstyled d-flex">
+                <a href="https://www.linkedin.com/in/mojotr/" target="_blank">
+                    <img src="{{ url_for('static', filename='images/linkedin.svg') }}" alt="GitHub" height="24"
+                         width="24" class="mx-2" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Let's Connect!">
+                </a>
+                <a href="https://github.com/Mojo-TR/" target="_blank">
+                    <img src="{{ url_for('static', filename='images/github.svg') }}" alt="Linkedin" height="24"
+                         width="24" class="mx-2" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="My Projects">
+                </a>
+                <a href="mailto:mojoroberts9702@gmail.com">
+                    <img src="{{ url_for('static', filename='images/envelope.svg') }}" alt="Email" height="24"
+                         width="24" class="mx-2" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="Email Me!">
+                </a>
+                <a href="https://docs.google.com/document/d/1rjKgHWiubDblMH6WMlpIQr6xNiwZWpnC/edit?usp=sharing&ouid=118022932957077150672&rtpof=true&sd=true" target="_blank">
+                    <img src="{{ url_for('static', filename='images/file-earmark-arrow-down.svg') }}" alt="Resume" height="24"
+                         width="24" class="mx-2" data-bs-toggle="tooltip" data-bs-placement="top" data-bs-title="My Resume">
+                </a>
+            </ul>
+        </footer>
+    </div>
+</footer>
+
+</body>
+</html>

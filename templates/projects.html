@@ -18,36 +18,23 @@
 
 <div class="p-4 mt-4 mx-4 text-center ">
     <h3> Project Spotlight</h3>
-    <h6> 311 Forecasting</h6>
-    <p> A data-driven forecasting project designed to predict future 311 service requests and uncover complaint trends
-        across Houston neighborhoods. With the goal to help city departments make proactive, data-informed decisions.
-        With clean and structured data, a Prophet-based time-series model was developed and tuned to capture seasonal
-        and geographic patterns. These forecasts were integrated into an interactive Dash dashboard, allowing users to
-        filter insights by department, category, or location. The result is a scalable, visual system that transforms
-        complex service data into clear, actionable insights—enabling teams to anticipate demand, optimize resource
-        allocation, and improve community response efficiency.</p>
+    <h6> Financial Anomaly Detector</h6>
+    <p> An end-to-end MLOps pipeline that ingests stock price data, detects statistical anomalies using machine learning, 
+        validates findings with R, tracks model performance drift over time, and surfaces alerts on a live Streamlit dashboard.</p>
         <nav class="nav justify-content-center">
-        <a class="nav-link" href="https://github.com/Mojo-TR/311Forecasting">Reopsitory</a>
+        <a class="nav-link" href="https://github.com/Mojo-TR/financial-anomaly-detector">Repository</a>
+        <a class="nav-link" href="https://financial-anomaly-detector-xxsfwbsuqkh8h3d2pynab3.streamlit.app/">Live Demo</a>
     </nav>
     <div id="carouselExampleAutoplaying" class="carousel slide px-4 mb-4" data-bs-ride="carousel">
         <div class="carousel-inner">
             <div class="carousel-item active">
-                <img src="{{ url_for('static', filename='images/home.png') }}" class="d-block w-100 border-secondary" alt="home">
+                <img src="{{ url_for('static', filename='images/dashboard.png') }}" class="d-block w-100 border-secondary" alt="home">
             </div>
             <div class="carousel-item">
-                <img src="{{ url_for('static', filename='images/map.png') }}" class="d-block w-100 border-secondary" alt="map">
+                <img src="{{ url_for('static', filename='images/mlflow_runs.png') }}" class="d-block w-100 border-secondary" alt="map">
             </div>
             <div class="carousel-item">
-                <img src="{{ url_for('static', filename='images/metrics.png') }}" class="d-block w-100 border-secondary" alt="metrics">
-            </div>
-            <div class="carousel-item">
-                <img src="{{ url_for('static', filename='images/timeseries.png') }}" class="d-block w-100 border-secondary" alt="timeseries">
-            </div>
-            <div class="carousel-item">
-                <img src="{{ url_for('static', filename='images/forecast.png') }}" class="d-block w-100 border-secondary" alt="forecasts">
-            </div>
-            <div class="carousel-item">
-                <img src="{{ url_for('static', filename='images/summary.png') }}" class="d-block w-100 border-secondary" alt="summary">
+                <img src="{{ url_for('static', filename='images/prefect_server_runs.png') }}" class="d-block w-100 border-secondary" alt="metrics">
             </div>
         </div>
         <button class="carousel-control-prev" type="button" data-bs-target="#carouselExampleAutoplaying"
@@ -64,7 +51,7 @@
 </div>
 
 <div class="container pb-5">
-    <h3 class="text-center mb-1">My Projects</h3>
+    <h3 class="text-center mb-1">Other Projects</h3>
     <div class="row justify-content-center align-items-stretch gx-4">
         <div class="col-md-4 d-flex">
             <div class="card bg-light m-3 d-flex flex-column h-100 w-100">
